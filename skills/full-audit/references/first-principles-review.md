@@ -1,9 +1,8 @@
-Think from first principles about what we're trying review here. Ask deeply:
+# First-Principles Review
 
-1. is anything here unnecessary, overly complicated, or based on weak assumptions? Challenge them.
+1. What here is unnecessary, overly complicated, or built on weak assumptions? Challenge it.
 2. What can be deleted entirely?
-3. What can be simplified now that unnecessary pieces are gone?
+3. What simplifies once unnecessary pieces are gone?
 
-Prefer deleting over simplifying, simplifying over optimizing, and optimizing over automating.
-
-It might be done too - you dont HAVE to go and make changes. if its good, leave it alone.
+Prefer: delete > simplify > optimize > automate.
+If the code is already good, leave it alone.
