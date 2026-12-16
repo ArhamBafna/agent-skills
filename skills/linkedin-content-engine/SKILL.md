@@ -1,6 +1,6 @@
 ---
 name: linkedin-content-engine
-description: >-
+description:
   Weekly LinkedIn content engine. Pulls fresh signal from your own profile plus
   a couple of creators you learn from, then produces a ranked idea bank and 5
   fully drafted LinkedIn posts in your voice — every idea and draft framed to one

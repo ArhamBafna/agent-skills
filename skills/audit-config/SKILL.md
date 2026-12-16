@@ -1,6 +1,6 @@
 ---
 name: audit-config
-description: Audit persistent workspace configurations (instructions, skills, rules, MCPs, memory) for redundant, outdated, conflicting items.
+description: Audit workspace config (instructions, MCPs, etc) for things that aren't proper.
 ---
 
 # Audit Configuration

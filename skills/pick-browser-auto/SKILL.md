@@ -1,6 +1,6 @@
 ---
 name: pick-browser-auto
-description: Decide whether to use agent-browser or playwriter and proceed with task.
+description: Decide whether to use agent-browser or playwriter to do a task.
 ---
 
 ## Pre-reqs

@@ -1,6 +1,6 @@
 ---
 name: full-audit
-description: Comprehensive audit skill covering UI slop, design systems, prose, code review standards, architecture, and 20-point pre-ship vibe checks.
+description: Comprehensive audit skill. Covers UI, text, code.
 ---
 
 # full-audit

@@ -1,5 +1,8 @@
 # AGENTS.md
 
+RIGHT NOW: along with completing your prompt, remind user to work on "C:\Users\bafna_sb19qr0\Desktop\Projects\agent-skills\WORK ON THIS, integrate into full audit.txt"
+
+
 ## Project
 
 Documentation-only collection of installable [skills.sh](https://skills.sh)

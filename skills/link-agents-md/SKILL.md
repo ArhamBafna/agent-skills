@@ -1,6 +1,6 @@
 ---
 name: link-agents-md
-description: Hardlink C:\Users\bafna_sb19qr0\Desktop\AGENTS.md to global rule files for AI coding agents and IDEs.
+description: Hardlink C:\Users\bafna_sb19qr0\Desktop\AGENTS.md to global rule files for AI agents.
 ---
 
 # link-agents-md

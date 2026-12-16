@@ -1,6 +1,6 @@
 ---
 name: mass-implement
-description: Implement multiple features, issues, or fixes in bulk without stopping using /implement skill
+description: Implement things in bulk.
 ---
 
 # Mass Implement
