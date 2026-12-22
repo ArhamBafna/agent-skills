@@ -27,6 +27,7 @@ Hardlink `C:\Users\bafna_sb19qr0\Desktop\AGENTS.md` to target agent global rules
 | **Codex** | `C:\Users\bafna_sb19qr0\.codex\AGENTS.md` |
 | **Devin (Profile)** | `C:\Users\bafna_sb19qr0\.devin\AGENTS.md` |
 | **Devin (AppData)** | `C:\Users\bafna_sb19qr0\AppData\Roaming\Devin\AGENTS.md` |
+| **Claude Code** | `C:\Users\bafna_sb19qr0\.claude\CLAUDE.md` |
 
 ---
 
